@@ -1,0 +1,29 @@
+.main-content {
+  flex: 1;
+  background: #dae5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  height: 100vh;
+}
+
+.content-box {
+  text-align: center;
+}
+
+.encryption {
+  display: flex;
+  margin-top: 100px;
+  color: #555;
+  padding: 0px;
+  text-align: center;
+ 
+  
+  
+}
+.encrypted-text {
+   margin-left: 5px;
+  
+}
